@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 // Copyright 2016-2025 Hristo Gochkov, Mathieu Carbou, Emil Muratov
 
-#ifndef ASYNCTCP_H_
-#define ASYNCTCP_H_
+#ifndef ASYNCTCP_H_  //--------------------to prevent the defination conflict
+#define ASYNCTCP_H_  
 
 #include "AsyncTCPVersion.h"
 #define ASYNCTCP_FORK_ESP32Async
